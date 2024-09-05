@@ -2,6 +2,5 @@
 /vendor
 *.zip
 *.rar
-/.vscode
-/.env
 /.idea
+config.bat
